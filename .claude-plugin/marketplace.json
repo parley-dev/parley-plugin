@@ -1,5 +1,4 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "parley",
   "description": "Parley for Claude Code: your legal team's casework, without switching apps.",
   "owner": {

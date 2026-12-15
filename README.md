@@ -13,21 +13,10 @@ Parley is where your legal team's casework happens: your files, communications, 
 
 Parley works as you. It only sees the Projects you can see in Parley, and it asks you to sign in with your Parley account the first time you use it.
 
-## Get started
+## New to Parley?
 
-New to Parley? Select **Connect** and sign up with your work email. You'll set up your firm's workspace and start a free trial, then go straight back to your assistant. If your firm already uses Parley, sign in with your Parley account.
-
-**Claude**: find Parley in the connector directory and select **Connect**.
-
-**ChatGPT and Codex**: find Parley in the plugin directory and select **Connect**.
-
-**Claude Code**: run these two commands, then sign in when Claude Code asks.
-
-```sh
-claude plugin marketplace add parley-dev/parley-plugin
-claude plugin install parley@parley
-```
+Sign up with your work email when Parley asks you to sign in. You'll create your firm's workspace and start a free trial, then go straight back to your conversation. If your firm already uses Parley, sign in with your Parley account.
 
 ## Help
 
-See [Getting support](https://docs.parley.so/help/getting-support) or email [founders@parley.so](mailto:founders@parley.so). Read our [privacy policy](https://www.parley.so/privacy-policy) and [terms of service](https://www.parley.so/terms-of-service).
+[Claude and ChatGPT](https://docs.parley.so/ai-assistants/claude-and-chatgpt) explains how to add Parley to each app. For anything else, see [Getting support](https://docs.parley.so/help/getting-support) or email [founders@parley.so](mailto:founders@parley.so). Read our [privacy policy](https://www.parley.so/privacy-policy) and [terms of service](https://www.parley.so/terms-of-service).
